@@ -108,6 +108,21 @@ function registerServiceWorker() {
   else window.addEventListener('load', register, { once: true });
 }
 
+/** Local development hosts (localhost, loopback, private LAN addresses, .local names). */
+export function isLocalHost(host = location.hostname) {
+  return (
+    host === 'localhost' ||
+    host === '[::1]' ||
+    host.endsWith('.local') ||
+    /^(127\.|10\.|192\.168\.|169\.254\.|172\.(1[6-9]|2\d|3[01])\.)/.test(host)
+  );
+}
+
+/** Address put into shared links: always the public site (also when opened via a workers.dev preview URL); the current origin only while developing locally. */
+export function publicOrigin() {
+  return isLocalHost() ? location.origin : SITE_URL;
+}
+
 const OG_LOCALE = { en: 'en_US', ja: 'ja_JP', es: 'es_ES', zh: 'zh_CN' };
 
 function setMeta(attr, key, value) {
@@ -135,7 +150,7 @@ export function applySeo(lang = getLang()) {
   }
 }
 
-export function initSiteChrome({ onLangChange = () => {}, shareUrl = () => `${location.origin}/` } = {}) {
+export function initSiteChrome({ onLangChange = () => {}, shareUrl = () => `${publicOrigin()}/` } = {}) {
   initLangMenu((lang) => {
     applySeo(lang);
     onLangChange(lang);

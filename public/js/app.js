@@ -1,5 +1,5 @@
 import { t, setLang, getLang, detectLang } from './i18n.js';
-import { initSiteChrome, showOnboardingOnce } from './site.js';
+import { initSiteChrome, showOnboardingOnce, publicOrigin } from './site.js';
 import { SyncClient, waitUntilHostTime } from './sync.js';
 import { VideoTilePlayer } from './video-tile.js';
 import { CanvasAnimPlayer } from './canvas-anim.js';
@@ -214,8 +214,8 @@ const loader = new MediaLoader(videoPlayer, (status) => {
 
 const JOIN_RETRY_LIMIT = 20;
 
-/** Origin used in invite links; "localhost" is swapped for the PC's LAN address. */
-let shareOrigin = location.origin;
+/** Origin used in invite links: the public site, or while developing locally the PC's LAN address instead of "localhost". */
+let shareOrigin = publicOrigin();
 if (['localhost', '127.0.0.1', '[::1]'].includes(location.hostname)) {
   fetch('/api/config')
     .then((r) => r.json())
