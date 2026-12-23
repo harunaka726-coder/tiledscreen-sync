@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#f7f5f0" />
+    <!-- seo:start -->
+    <script>(function(w,d,s,l,i){if(/[?&]embed=/.test(location.search))return;w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-M9F69WDR');</script>
+    <title>How to use TiledScreen Sync – multi-phone video wall guide</title>
+    <meta name="description" content="Step-by-step guide to TiledScreen Sync: create a room, invite phones with a code, choose a quad, stacked or side-by-side layout, and play one video across every screen in sync." />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <meta name="author" content="Haru Nakajima" />
+    <meta name="application-name" content="TiledScreen Sync" />
+    <link rel="author" href="https://harunakajima.com/" />
+    <link rel="canonical" href="https://tiledscreensync.harunakajima.com/howto" />
+    <link rel="alternate" hreflang="en" href="https://tiledscreensync.harunakajima.com/howto?lang=en" />
+    <link rel="alternate" hreflang="ja" href="https://tiledscreensync.harunakajima.com/howto?lang=ja" />
+    <link rel="alternate" hreflang="es" href="https://tiledscreensync.harunakajima.com/howto?lang=es" />
+    <link rel="alternate" hreflang="zh-Hans" href="https://tiledscreensync.harunakajima.com/howto?lang=zh" />
+    <link rel="alternate" hreflang="x-default" href="https://tiledscreensync.harunakajima.com/howto" />
+    <link rel="alternate" type="text/plain" title="LLM summary" href="https://tiledscreensync.harunakajima.com/llms.txt" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="TiledScreen Sync" />
+    <meta property="og:title" content="How to use TiledScreen Sync – multi-phone video wall guide" />
+    <meta property="og:description" content="Step-by-step guide to TiledScreen Sync: create a room, invite phones with a code, choose a quad, stacked or side-by-side layout, and play one video across every screen in sync." />
+    <meta property="og:url" content="https://tiledscreensync.harunakajima.com/howto" />
+    <meta property="og:image" content="https://tiledscreensync.harunakajima.com/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Four phones showing one picture as a single screen – TiledScreen Sync" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:locale:alternate" content="ja_JP" />
+    <meta property="og:locale:alternate" content="es_ES" />
+    <meta property="og:locale:alternate" content="zh_CN" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@haru_nakajima_" />
+    <meta name="twitter:creator" content="@haru_nakajima_" />
+    <meta name="twitter:title" content="How to use TiledScreen Sync – multi-phone video wall guide" />
+    <meta name="twitter:description" content="Step-by-step guide to TiledScreen Sync: create a room, invite phones with a code, choose a quad, stacked or side-by-side layout, and play one video across every screen in sync." />
+    <meta name="twitter:image" content="https://tiledscreensync.harunakajima.com/og-image.png" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://tiledscreensync.harunakajima.com/#website",
+      "url": "https://tiledscreensync.harunakajima.com/",
+      "name": "TiledScreen Sync",
+      "description": "Free browser app that splits one video across 2–4 smartphones and plays it in sync as a single big screen. No install, no sign-up: create a room, share the invite code, tap play.",
+      "inLanguage": [
+        "en",
+        "ja",
+        "es",
+        "zh-Hans"
+      ],
+      "publisher": {
+        "@id": "https://harunakajima.com/#person"
+      }
+    },
+    {
+      "@type": "WebApplication",
+      "@id": "https://tiledscreensync.harunakajima.com/#app",
+      "name": "TiledScreen Sync",
+      "alternateName": [
+        "TiledScreen",
+        "タイルドスクリーン・シンク"
+      ],
+      "url": "https://tiledscreensync.harunakajima.com/",
+      "description": "Free browser app that splits one video across 2–4 smartphones and plays it in sync as a single big screen. No install, no sign-up: create a room, share the invite code, tap play.",
+      "applicationCategory": "MultimediaApplication",
+      "applicationSubCategory": "Multi-screen video player",
+      "operatingSystem": "Any (web browser: Chrome, Safari, Edge, Firefox; Android, iOS, Windows, macOS)",
+      "browserRequirements": "Requires JavaScript, WebSocket and HTML5 video.",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "inLanguage": [
+        "en",
+        "ja",
+        "es",
+        "zh-Hans"
+      ],
+      "image": "https://tiledscreensync.harunakajima.com/icons/icon-512.png",
+      "screenshot": "https://tiledscreensync.harunakajima.com/og-image.png",
+      "featureList": [
+        "Split one video across 2–4 smartphones as a single large screen",
+        "Synchronized start and continuous drift correction over WebSocket",
+        "Invite devices with a six-character room code or link; no sign-up",
+        "Layouts: 2×2 quad (landscape or portrait), stacked, side by side",
+        "Built-in sample videos (goldfish, fireworks, train window) or your own video",
+        "Streaming playback with automatic fallback to a synced Canvas animation",
+        "Works in the browser; installable as a PWA; English, Japanese, Spanish, Chinese"
+      ],
+      "keywords": "multi-screen video, video wall with phones, synchronized video playback, multiple smartphones one video, tiled display, スマホ 複数 同期再生, マルチ画面 動画",
+      "author": {
+        "@id": "https://harunakajima.com/#person"
+      },
+      "creator": {
+        "@id": "https://harunakajima.com/#person"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://harunakajima.com/#person",
+      "name": "Haru Nakajima",
+      "url": "https://harunakajima.com/",
+      "sameAs": [
+        "https://x.com/haru_nakajima_",
+        "https://www.threads.com/@haru_nakajima_",
+        "https://www.instagram.com/haru_nakajima_/"
+      ]
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://tiledscreensync.harunakajima.com/howto#howto",
+      "name": "How to use TiledScreen Sync – multi-phone video wall guide",
+      "description": "Step-by-step guide to TiledScreen Sync: create a room, invite phones with a code, choose a quad, stacked or side-by-side layout, and play one video across every screen in sync.",
+      "inLanguage": "en",
+      "totalTime": "PT3M",
+      "estimatedCost": {
+        "@type": "MonetaryAmount",
+        "currency": "USD",
+        "value": "0"
+      },
+      "supply": [
+        {
+          "@type": "HowToSupply",
+          "name": "2–4 smartphones"
+        }
+      ],
+      "tool": [
+        {
+          "@type": "HowToTool",
+          "name": "A web browser"
+        }
+      ],
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "What you need",
+          "text": "Host: a PC or phone that creates the room and picks the video; Clients: 2–4 phones to line up; An internet connection on every device (they do not need to share a Wi-Fi network)",
+          "url": "https://tiledscreensync.harunakajima.com/howto#step-1"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "Create a room",
+          "text": "Tap + on the home screen to create a room with a six-character invite code.",
+          "url": "https://tiledscreensync.harunakajima.com/howto#step-2"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "Invite the clients",
+          "text": "The share button in the dock shows the invite code and link. Clients open the link, or type the code on the home screen and tap →.",
+          "url": "https://tiledscreensync.harunakajima.com/howto#step-3"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 4,
+          "name": "Choose the layout",
+          "text": "Use the four-square button to pick a shape (quad, stacked, side by side…), then tap the tiles in the centre picture to place each device. Clients can also tap a free tile themselves. Each shape fixes whether phones are held upright or sideways.",
+          "url": "https://tiledscreensync.harunakajima.com/howto#step-4"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 5,
+          "name": "Pick a video and play",
+          "text": "Choose one of the sample videos (goldfish, fireworks, train window) in settings, or your own video with the upload button. Every device streams it, and when all are ready, ▶ starts them at the same moment and ↻ restarts. If a device cannot load the video it shows a synced Canvas animation instead.",
+          "url": "https://tiledscreensync.harunakajima.com/howto#step-5"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 6,
+          "name": "Show only the picture",
+          "text": "The fullscreen button, or a double tap on the screen, hides the controls. Match the phone brightness and place them edge to edge for a seamless picture.",
+          "url": "https://tiledscreensync.harunakajima.com/howto#step-6"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 7,
+          "name": "Fine tuning",
+          "text": "The settings button holds per-device zoom and position correction, plus status such as sync drift (ms).",
+          "url": "https://tiledscreensync.harunakajima.com/howto#step-7"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 8,
+          "name": "Troubleshooting",
+          "text": "Playback does not start: tap the screen to allow playback (browser autoplay rules); A phone shows the animation instead of the video: the connection is slow or the video format is not supported; try a sample video or a smaller MP4; Safari on iPhone has no fullscreen button: hide the controls with the eye icon instead",
+          "url": "https://tiledscreensync.harunakajima.com/howto#step-8"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://tiledscreensync.harunakajima.com/howto#faq",
+      "inLanguage": "en",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is TiledScreen Sync?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A free web app that turns several smartphones into one large screen. Each phone shows its own part of the same video, and playback starts and stays in sync across all of them."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I need to install an app or create an account?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. It runs in the browser (Chrome, Safari, Edge, Firefox) on phones, tablets and PCs. You can also add it to your home screen as a web app."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How many phones can I use?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Layouts are made for 2 to 4 phones: a 2×2 quad (landscape or portrait), two stacked, or two side by side. The host can be a PC or one of the phones."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do all devices have to be on the same Wi-Fi?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Devices only need an internet connection. They join the same room with the invite code and each one streams the video."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which videos can I play?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Built-in samples (goldfish, fireworks, train window) or your own video file (MP4, WebM or MOV, up to 95 MB). Uploaded videos are kept only temporarily and are deleted automatically after the room closes."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How accurate is the sync?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Every device measures its clock offset to the server every couple of seconds, starts at a scheduled moment and keeps correcting drift while playing. The settings panel shows the current drift in milliseconds; it is usually a few tens of milliseconds or less."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is it free?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. TiledScreen Sync is free to use, with no sign-up or in-app purchases."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "TiledScreen Sync",
+          "item": "https://tiledscreensync.harunakajima.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "How to use",
+          "item": "https://tiledscreensync.harunakajima.com/howto"
+        }
+      ]
+    }
+  ]
+}
+    </script>
+    <!-- seo:end -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto+Flex:opsz,wght@8..144,400..800&family=Noto+Sans+JP:wght@400;500;700&family=JetBrains+Mono:wght@500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="icon" href="/icons/icon.svg?v=2" type="image/svg+xml" />
+    <link rel="icon" href="/icons/favicon-32.png?v=2" sizes="32x32" type="image/png" />
+    <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png?v=2" />
+    <meta name="apple-mobile-web-app-title" content="TiledScreen" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <link rel="stylesheet" href="/css/styles.css" />
+  </head>
+  <body class="page-howto" data-linked="false">
+    <!-- gtm-noscript:start -->
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-M9F69WDR" height="0" width="0" style="display:none;visibility:hidden" title="Google Tag Manager"></iframe></noscript>
+    <!-- gtm-noscript:end -->
+    <script>
+      if (new URLSearchParams(location.search).has('embed')) document.body.classList.add('is-embed');
+    </script>
+    <header class="topbar">
+      <div class="topbar-left">
+        <a class="back-chip" href="/" data-i18n-label="home">
+          <i data-icon="arrow_back" data-size="20"></i>
+          <span class="logo" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+          <span class="back-chip-name">TiledScreen Sync</span>
+        </a>
+      </div>
+      <div class="topbar-actions">
+        <button type="button" id="btn-site-share" class="icon-btn" data-i18n-label="shareSite"><i data-icon="share"></i></button>
+        <button type="button" id="btn-lang" class="icon-btn" data-i18n-label="language" aria-haspopup="menu" aria-expanded="false"><i data-icon="language"></i></button>
+      </div>
+    </header>
+    <div class="menu-pop" id="lang-pop" role="menu" hidden></div>
+
+    <main class="howto" id="howto">
+      <!-- prerender:start -->
+    <div class="howto-head"><h1 class="howto-title">How to use</h1><p class="howto-lead">Line up several phones and play one video across them as a single big screen, in sync.</p><a class="btn-filled howto-start" href="/"><span>Create room</span></a></div>
+      <ol class="howto-sections">
+        <li class="howto-card" id="step-1"><div class="howto-body"><h2><span class="mono howto-num">01</span><span>What you need</span></h2><ul><li>Host: a PC or phone that creates the room and picks the video</li><li>Clients: 2–4 phones to line up</li><li>An internet connection on every device (they do not need to share a Wi-Fi network)</li></ul></div></li>
+        <li class="howto-card" id="step-2"><div class="howto-body"><h2><span class="mono howto-num">02</span><span>Create a room</span></h2><p>Tap + on the home screen to create a room with a six-character invite code.</p></div></li>
+        <li class="howto-card" id="step-3"><div class="howto-body"><h2><span class="mono howto-num">03</span><span>Invite the clients</span></h2><p>The share button in the dock shows the invite code and link. Clients open the link, or type the code on the home screen and tap →.</p></div></li>
+        <li class="howto-card" id="step-4"><div class="howto-body"><h2><span class="mono howto-num">04</span><span>Choose the layout</span></h2><p>Use the four-square button to pick a shape (quad, stacked, side by side…), then tap the tiles in the centre picture to place each device. Clients can also tap a free tile themselves. Each shape fixes whether phones are held upright or sideways.</p></div></li>
+        <li class="howto-card" id="step-5"><div class="howto-body"><h2><span class="mono howto-num">05</span><span>Pick a video and play</span></h2><p>Choose one of the sample videos (goldfish, fireworks, train window) in settings, or your own video with the upload button. Every device streams it, and when all are ready, ▶ starts them at the same moment and ↻ restarts. If a device cannot load the video it shows a synced Canvas animation instead.</p></div></li>
+        <li class="howto-card" id="step-6"><div class="howto-body"><h2><span class="mono howto-num">06</span><span>Show only the picture</span></h2><p>The fullscreen button, or a double tap on the screen, hides the controls. Match the phone brightness and place them edge to edge for a seamless picture.</p></div></li>
+        <li class="howto-card" id="step-7"><div class="howto-body"><h2><span class="mono howto-num">07</span><span>Fine tuning</span></h2><p>The settings button holds per-device zoom and position correction, plus status such as sync drift (ms).</p></div></li>
+        <li class="howto-card" id="step-8"><div class="howto-body"><h2><span class="mono howto-num">08</span><span>Troubleshooting</span></h2><ul><li>Playback does not start: tap the screen to allow playback (browser autoplay rules)</li><li>A phone shows the animation instead of the video: the connection is slow or the video format is not supported; try a sample video or a smaller MP4</li><li>Safari on iPhone has no fullscreen button: hide the controls with the eye icon instead</li></ul></div></li>
+      </ol>
+      <section class="howto-faq" id="faq">
+        <h2 class="howto-faq-title">FAQ</h2>
+          <details class="howto-faq-item"><summary>What is TiledScreen Sync?</summary><p>A free web app that turns several smartphones into one large screen. Each phone shows its own part of the same video, and playback starts and stays in sync across all of them.</p></details>
+          <details class="howto-faq-item"><summary>Do I need to install an app or create an account?</summary><p>No. It runs in the browser (Chrome, Safari, Edge, Firefox) on phones, tablets and PCs. You can also add it to your home screen as a web app.</p></details>
+          <details class="howto-faq-item"><summary>How many phones can I use?</summary><p>Layouts are made for 2 to 4 phones: a 2×2 quad (landscape or portrait), two stacked, or two side by side. The host can be a PC or one of the phones.</p></details>
+          <details class="howto-faq-item"><summary>Do all devices have to be on the same Wi-Fi?</summary><p>No. Devices only need an internet connection. They join the same room with the invite code and each one streams the video.</p></details>
+          <details class="howto-faq-item"><summary>Which videos can I play?</summary><p>Built-in samples (goldfish, fireworks, train window) or your own video file (MP4, WebM or MOV, up to 95 MB). Uploaded videos are kept only temporarily and are deleted automatically after the room closes.</p></details>
+          <details class="howto-faq-item"><summary>How accurate is the sync?</summary><p>Every device measures its clock offset to the server every couple of seconds, starts at a scheduled moment and keeps correcting drift while playing. The settings panel shows the current drift in milliseconds; it is usually a few tens of milliseconds or less.</p></details>
+          <details class="howto-faq-item"><summary>Is it free?</summary><p>Yes. TiledScreen Sync is free to use, with no sign-up or in-app purchases.</p></details>
+      </section>
+    <!-- prerender:end -->
+    </main>
+
+    <footer class="site-footer" id="site-footer">
+      <div class="ad-slot" id="ad-slot"></div>
+      <nav class="footer-links">
+        <a data-site-link="privacy" href="https://harunaka726-coder.github.io/tiledscreen-sync-privacy/" target="_blank" rel="noopener" data-i18n="privacy">Privacy Policy</a>
+        <a data-site-link="contact" href="https://harunakajima.com/contact/" target="_blank" rel="noopener" data-i18n="contact">Contact</a>
+        <a data-site-link="works" href="https://harunakajima.com/" target="_blank" rel="noopener" data-i18n="works">Other works</a>
+        <span class="copyright">© 2026 Haru Nakajima</span>
+      </nav>
+    </footer>
+
+    <script type="module" src="/js/howto.js"></script>
+  </body>
+</html>

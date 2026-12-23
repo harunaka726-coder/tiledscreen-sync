@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover"
+    />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="theme-color" content="#f7f5f0" />
+    <!-- seo:start -->
+    <script>(function(w,d,s,l,i){if(/[?&]embed=/.test(location.search))return;w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-M9F69WDR');</script>
+    <title>TiledScreen Sync – Play one video across multiple phones in sync</title>
+    <meta name="description" content="Free browser app that splits one video across 2–4 smartphones and plays it in sync as a single big screen. No install, no sign-up: create a room, share the invite code, tap play." />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <meta name="author" content="Haru Nakajima" />
+    <meta name="application-name" content="TiledScreen Sync" />
+    <link rel="author" href="https://harunakajima.com/" />
+    <link rel="canonical" href="https://tiledscreensync.harunakajima.com/" />
+    <link rel="alternate" hreflang="en" href="https://tiledscreensync.harunakajima.com/?lang=en" />
+    <link rel="alternate" hreflang="ja" href="https://tiledscreensync.harunakajima.com/?lang=ja" />
+    <link rel="alternate" hreflang="es" href="https://tiledscreensync.harunakajima.com/?lang=es" />
+    <link rel="alternate" hreflang="zh-Hans" href="https://tiledscreensync.harunakajima.com/?lang=zh" />
+    <link rel="alternate" hreflang="x-default" href="https://tiledscreensync.harunakajima.com/" />
+    <link rel="alternate" type="text/plain" title="LLM summary" href="https://tiledscreensync.harunakajima.com/llms.txt" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="TiledScreen Sync" />
+    <meta property="og:title" content="TiledScreen Sync – Play one video across multiple phones in sync" />
+    <meta property="og:description" content="Free browser app that splits one video across 2–4 smartphones and plays it in sync as a single big screen. No install, no sign-up: create a room, share the invite code, tap play." />
+    <meta property="og:url" content="https://tiledscreensync.harunakajima.com/" />
+    <meta property="og:image" content="https://tiledscreensync.harunakajima.com/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Four phones showing one picture as a single screen – TiledScreen Sync" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:locale:alternate" content="ja_JP" />
+    <meta property="og:locale:alternate" content="es_ES" />
+    <meta property="og:locale:alternate" content="zh_CN" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@haru_nakajima_" />
+    <meta name="twitter:creator" content="@haru_nakajima_" />
+    <meta name="twitter:title" content="TiledScreen Sync – Play one video across multiple phones in sync" />
+    <meta name="twitter:description" content="Free browser app that splits one video across 2–4 smartphones and plays it in sync as a single big screen. No install, no sign-up: create a room, share the invite code, tap play." />
+    <meta name="twitter:image" content="https://tiledscreensync.harunakajima.com/og-image.png" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://tiledscreensync.harunakajima.com/#website",
+      "url": "https://tiledscreensync.harunakajima.com/",
+      "name": "TiledScreen Sync",
+      "description": "Free browser app that splits one video across 2–4 smartphones and plays it in sync as a single big screen. No install, no sign-up: create a room, share the invite code, tap play.",
+      "inLanguage": [
+        "en",
+        "ja",
+        "es",
+        "zh-Hans"
+      ],
+      "publisher": {
+        "@id": "https://harunakajima.com/#person"
+      }
+    },
+    {
+      "@type": "WebApplication",
+      "@id": "https://tiledscreensync.harunakajima.com/#app",
+      "name": "TiledScreen Sync",
+      "alternateName": [
+        "TiledScreen",
+        "タイルドスクリーン・シンク"
+      ],
+      "url": "https://tiledscreensync.harunakajima.com/",
+      "description": "Free browser app that splits one video across 2–4 smartphones and plays it in sync as a single big screen. No install, no sign-up: create a room, share the invite code, tap play.",
+      "applicationCategory": "MultimediaApplication",
+      "applicationSubCategory": "Multi-screen video player",
+      "operatingSystem": "Any (web browser: Chrome, Safari, Edge, Firefox; Android, iOS, Windows, macOS)",
+      "browserRequirements": "Requires JavaScript, WebSocket and HTML5 video.",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "inLanguage": [
+        "en",
+        "ja",
+        "es",
+        "zh-Hans"
+      ],
+      "image": "https://tiledscreensync.harunakajima.com/icons/icon-512.png",
+      "screenshot": "https://tiledscreensync.harunakajima.com/og-image.png",
+      "featureList": [
+        "Split one video across 2–4 smartphones as a single large screen",
+        "Synchronized start and continuous drift correction over WebSocket",
+        "Invite devices with a six-character room code or link; no sign-up",
+        "Layouts: 2×2 quad (landscape or portrait), stacked, side by side",
+        "Built-in sample videos (goldfish, fireworks, train window) or your own video",
+        "Streaming playback with automatic fallback to a synced Canvas animation",
+        "Works in the browser; installable as a PWA; English, Japanese, Spanish, Chinese"
+      ],
+      "keywords": "multi-screen video, video wall with phones, synchronized video playback, multiple smartphones one video, tiled display, スマホ 複数 同期再生, マルチ画面 動画",
+      "author": {
+        "@id": "https://harunakajima.com/#person"
+      },
+      "creator": {
+        "@id": "https://harunakajima.com/#person"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://harunakajima.com/#person",
+      "name": "Haru Nakajima",
+      "url": "https://harunakajima.com/",
+      "sameAs": [
+        "https://x.com/haru_nakajima_",
+        "https://www.threads.com/@haru_nakajima_",
+        "https://www.instagram.com/haru_nakajima_/"
+      ]
+    }
+  ]
+}
+    </script>
+    <!-- seo:end -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto+Flex:opsz,wght@8..144,400..800&family=Noto+Sans+JP:wght@400;500;700&family=JetBrains+Mono:wght@500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="icon" href="/icons/icon.svg?v=2" type="image/svg+xml" />
+    <link rel="icon" href="/icons/favicon-32.png?v=2" sizes="32x32" type="image/png" />
+    <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png?v=2" />
+    <meta name="apple-mobile-web-app-title" content="TiledScreen" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <link rel="stylesheet" href="/css/styles.css" />
+  </head>
+  <body data-role="client" data-linked="false" data-mode="video" class="is-loading">
+    <!-- gtm-noscript:start -->
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-M9F69WDR" height="0" width="0" style="display:none;visibility:hidden" title="Google Tag Manager"></iframe></noscript>
+    <!-- gtm-noscript:end -->
+    <!-- Full-screen skeleton: mirrors the real layout while the app boots or links -->
+    <div class="skeleton" id="skeleton" aria-hidden="true">
+      <script>
+        (function () {
+          var q = location.search;
+          var linking = /[?&](create|join)=/.test(q) || !!sessionStorage.getItem('tss-link');
+          document.getElementById('skeleton').dataset.variant = linking ? 'room' : 'home';
+        })();
+      </script>
+      <div class="sk-home">
+        <span class="sk sk-logo"></span>
+        <span class="sk sk-line sk-title"></span>
+        <span class="sk sk-fabxl"></span>
+        <span class="sk sk-field"></span>
+      </div>
+      <div class="sk-room">
+        <div class="sk-top">
+          <span class="sk sk-chip"></span>
+          <span class="sk-gap"></span>
+          <span class="sk sk-chip short"></span>
+        </div>
+        <div class="sk-grid">
+          <span class="sk"></span><span class="sk"></span><span class="sk"></span><span class="sk"></span>
+        </div>
+        <span class="sk sk-dock"></span>
+      </div>
+    </div>
+
+    <div id="app">
+      <!-- Stage: the picture is the protagonist -->
+      <main class="stage" id="stage">
+        <video id="video" muted playsinline webkit-playsinline preload="auto" crossorigin="anonymous"></video>
+        <canvas id="canvas"></canvas>
+        <div class="tile-badge" id="tile-badge" aria-hidden="true">
+          <div id="badge-diagram"></div>
+          <span id="badge-text"></span>
+        </div>
+        <div class="notice" id="notice" hidden>
+          <div class="notice-icon" id="notice-icon" hidden><i data-icon="touch" data-size="40"></i></div>
+          <div id="notice-diagram"></div>
+          <div class="notice-title" id="notice-title"></div>
+          <div class="notice-sub" id="notice-sub"></div>
+        </div>
+      </main>
+
+      <div class="scrim linked-only" id="scrim"></div>
+
+      <!-- Top bar -->
+      <header class="topbar" id="topbar">
+        <div class="topbar-left">
+          <span class="logo brand" aria-label="TiledScreen Sync"><i></i><i></i><i></i><i></i></span>
+          <button type="button" class="room-chip linked-only" id="room-chip" data-i18n-label="roomTitle">
+            <span class="link-dot" id="link-dot"></span>
+            <span class="mono" id="joined-room"></span>
+            <span class="room-count"><i data-icon="devices" data-size="16"></i><span class="mono" id="link-status"></span></span>
+          </button>
+        </div>
+        <div class="topbar-actions">
+          <a id="btn-help" class="icon-btn" href="/howto" data-i18n-label="help"><i data-icon="help"></i></a>
+          <button type="button" id="btn-site-share" class="icon-btn" data-i18n-label="shareSite"><i data-icon="share"></i></button>
+          <button type="button" id="btn-lang" class="icon-btn" data-i18n-label="language" aria-haspopup="menu" aria-expanded="false"><i data-icon="language"></i></button>
+          <button type="button" id="btn-fullscreen" class="icon-btn" data-i18n-label="fullscreen"><i data-icon="fullscreen"></i></button>
+          <button type="button" id="btn-toggle-ui" class="icon-btn" data-i18n-label="hideUi"><i data-icon="visibility_off"></i></button>
+        </div>
+      </header>
+      <div class="menu-pop" id="lang-pop" role="menu" hidden></div>
+
+      <!-- Home: create or join -->
+      <section class="home unlinked-only" id="home">
+        <div class="home-card">
+          <span class="logo logo-xl" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+          <h1 class="home-title">TiledScreen Sync</h1>
+          <p class="home-tagline" data-i18n="tagline">Play one video across several phones, in sync</p>
+          <button type="button" id="btn-create" class="fab-xl" data-i18n-label="createRoom">
+            <i data-icon="add" data-size="36"></i>
+          </button>
+          <div class="join-field">
+            <input
+              id="join-code"
+              class="code-input"
+              type="text"
+              inputmode="latin"
+              autocapitalize="characters"
+              autocomplete="off"
+              spellcheck="false"
+              maxlength="9"
+              placeholder="ABC-DEF"
+              data-i18n-label="joinCode"
+            />
+            <button type="button" id="btn-join" class="icon-btn filled" data-i18n-label="join">
+              <i data-icon="arrow_forward"></i>
+            </button>
+          </div>
+          <p class="field-error" id="home-error" hidden></p>
+        </div>
+      </section>
+
+      <!-- Hero: the current arrangement, large and central -->
+      <section class="hero linked-only" id="hero">
+        <div class="hero-meta">
+          <span class="mono tag" id="hero-form-id"></span>
+        </div>
+
+        <div class="client-only hero-body">
+          <div class="my-position" id="my-diagram"></div>
+          <p class="position-text" id="my-position-text"></p>
+          <div class="progress slim" id="download-progress" hidden><span></span></div>
+          <p class="field-error" id="claim-error" hidden></p>
+        </div>
+
+        <div class="host-only hero-body">
+          <div class="tile-map" id="tile-map"></div>
+        </div>
+      </section>
+
+      <!-- Waiting-for-devices chip, above the dock -->
+      <div class="armed linked-only host-only" id="armed-row" hidden>
+        <span class="armed-spinner" aria-hidden="true"></span>
+        <span class="armed-text" id="armed-text"></span>
+        <button type="button" id="btn-force-play" class="icon-btn sm" data-i18n-label="forcePlay"><i data-icon="bolt"></i></button>
+        <button type="button" id="btn-cancel-play" class="icon-btn sm" data-i18n-label="cancelPlay"><i data-icon="close"></i></button>
+      </div>
+
+      <!-- Popover: form presets -->
+      <div class="popover linked-only host-only" id="form-pop" hidden>
+        <div class="form-presets" id="form-presets"></div>
+      </div>
+
+      <!-- Popover: invite -->
+      <div class="popover linked-only host-only" id="share-pop" hidden>
+        <div class="invite">
+          <div class="invite-code" id="invite-code"></div>
+          <input id="share-url" class="share-url" type="text" readonly tabindex="-1" />
+          <div class="btn-row center">
+            <button type="button" id="btn-copy" class="icon-btn tonal" data-i18n-label="copy"><i data-icon="content_copy"></i></button>
+            <button type="button" id="btn-share" class="icon-btn tonal" hidden data-i18n-label="share"><i data-icon="share"></i></button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Dock: the only always-visible controls -->
+      <nav class="dock linked-only" id="dock">
+        <div class="dock-group host-only">
+          <button type="button" class="dock-btn video-only" id="dropzone" data-i18n-label="pickVideoHost"><i data-icon="upload"></i></button>
+          <button type="button" class="dock-btn" id="btn-play" data-i18n-label="play"><i data-icon="play_arrow"></i></button>
+          <button type="button" class="dock-btn" id="btn-restart" data-i18n-label="restart"><i data-icon="replay"></i></button>
+        </div>
+        <span class="dock-sep host-only"></span>
+        <div class="dock-group host-only">
+          <button type="button" class="dock-btn" id="btn-forms" data-pop="form-pop" data-i18n-label="formTitle"><i data-icon="grid"></i></button>
+          <button type="button" class="dock-btn" id="btn-share-open" data-pop="share-pop" data-i18n-label="share"><i data-icon="share"></i></button>
+        </div>
+        <div class="dock-group client-only">
+          <button type="button" class="dock-btn" id="btn-wait" data-i18n-label="waitButton"><i data-icon="hourglass"></i></button>
+          <button type="button" class="dock-btn video-only" id="btn-fallback" data-i18n-label="useLocal"><i data-icon="folder_open"></i></button>
+        </div>
+        <span class="dock-sep"></span>
+        <button type="button" class="dock-btn" id="btn-settings" data-i18n-label="settings"><i data-icon="tune"></i></button>
+      </nav>
+      <input id="host-file" type="file" accept="video/*" hidden />
+      <input id="fallback-file" type="file" accept="video/*" hidden />
+
+      <!-- Drawer: everything else, folded away -->
+      <div class="drawer-scrim linked-only" id="drawer-scrim"></div>
+      <aside class="drawer linked-only" id="panel" aria-hidden="true">
+        <div class="drawer-head">
+          <h2 data-i18n="settings">設定</h2>
+          <button type="button" class="icon-btn" id="sheet-handle" data-i18n-label="close"><i data-icon="close"></i></button>
+        </div>
+        <div class="drawer-scroll">
+          <!-- Room: start over or leave -->
+          <section class="group">
+            <div class="group-head">
+              <h3 data-i18n="roomTitle">ルーム</h3>
+              <span class="mono tag" id="drawer-room-code"></span>
+            </div>
+            <div class="room-actions">
+              <button type="button" id="btn-new-room" class="action-btn"><i data-icon="add" data-size="20"></i><span data-i18n="newRoom"></span></button>
+              <button type="button" id="btn-leave" class="action-btn danger"><i data-icon="logout" data-size="20"></i><span id="btn-leave-text"></span></button>
+            </div>
+          </section>
+
+          <!-- Devices (host) -->
+          <section class="group host-only">
+            <div class="group-head">
+              <h3 data-i18n="arrange">配置</h3>
+              <button type="button" id="btn-auto-assign" class="icon-btn sm" data-i18n-label="autoAssign"><i data-icon="auto_fix"></i></button>
+              <button type="button" id="btn-clear-assign" class="icon-btn sm" data-i18n-label="clearAssign"><i data-icon="restart"></i></button>
+            </div>
+            <ul class="device-list" id="device-list"></ul>
+          </section>
+
+          <!-- Source -->
+          <section class="group" id="source-card">
+            <div class="group-head"><h3 data-i18n="source">ソース</h3></div>
+            <div class="segmented host-only" id="source-mode" role="group">
+              <button type="button" data-mode="video" aria-pressed="true" data-i18n-label="modeVideo"><i data-icon="movie"></i><span class="mono">VIDEO</span></button>
+              <button type="button" data-mode="canvas" aria-pressed="false" data-i18n-label="modeCanvas"><i data-icon="animation"></i><span class="mono">CANVAS</span></button>
+            </div>
+            <div class="video-only host-only media-box">
+              <span class="media-name" id="dropzone-name"></span>
+              <div class="progress" id="upload-progress" hidden><span></span></div>
+              <p class="status-line" id="upload-status"></p>
+              <div class="btn-row">
+                <button type="button" id="btn-upload-retry" class="icon-btn tonal" hidden data-i18n-label="uploadRetry"><i data-icon="refresh"></i></button>
+                <button type="button" id="btn-local-only" class="icon-btn tonal" hidden data-i18n-label="askLocal"><i data-icon="cloud_off"></i></button>
+                <button type="button" id="btn-media-delete" class="icon-btn" hidden data-i18n-label="mediaDelete"><i data-icon="delete"></i></button>
+              </div>
+              <div class="sample-box" id="sample-box" hidden>
+                <span class="sample-title" data-i18n="samples">サンプル動画</span>
+                <div class="sample-list" id="sample-list"></div>
+              </div>
+            </div>
+            <p class="status-line video-only client-only" id="remote-status"></p>
+          </section>
+
+          <!-- Playback (host) -->
+          <section class="group host-only">
+            <div class="group-head">
+              <h3 data-i18n="playback">再生</h3>
+              <span class="mono tag" id="ready-summary"></span>
+            </div>
+            <label class="switch">
+              <span class="switch-label"><span data-i18n="autoPlayReady"></span></span>
+              <input id="auto-play-ready" type="checkbox" checked />
+              <span class="switch-track"><span class="switch-thumb"></span></span>
+            </label>
+            <div class="field-row">
+              <label class="field" data-i18n-label="leadTime">
+                <i data-icon="timer" data-size="20"></i>
+                <input id="lead-time" type="number" min="0.2" max="5" step="0.1" value="1.0" />
+                <span class="unit mono">S</span>
+              </label>
+              <label class="field" data-i18n-label="seek">
+                <i data-icon="fast_forward" data-size="20"></i>
+                <input id="seek-time" type="number" min="0" step="0.1" value="0" />
+                <span class="unit mono">S</span>
+              </label>
+              <button type="button" id="btn-seek" class="icon-btn tonal" data-i18n-label="seekGo"><i data-icon="arrow_forward"></i></button>
+            </div>
+          </section>
+
+          <!-- Display adjust -->
+          <section class="group">
+            <div class="group-head">
+              <h3 data-i18n="adjust">表示調整</h3>
+              <label class="icon-toggle icon-btn sm" data-i18n-label="mute">
+                <input id="mute" type="checkbox" checked />
+                <i class="when-on" data-icon="volume_off"></i>
+                <i class="when-off" data-icon="volume_up"></i>
+              </label>
+              <button type="button" id="btn-reset-adjust" class="icon-btn sm" data-i18n-label="resetAdjust"><i data-icon="restart"></i></button>
+            </div>
+            <label class="slider">
+              <span class="slider-head"><span class="mono">ZOOM</span><output class="mono" id="scale-val">1.00</output></span>
+              <input id="scale" type="range" min="0.7" max="1.4" step="0.01" value="1" />
+            </label>
+            <label class="slider">
+              <span class="slider-head"><span class="mono">X</span><output class="mono" id="ox-val">0</output></span>
+              <input id="offset-x" type="range" min="-200" max="200" step="1" value="0" />
+            </label>
+            <label class="slider">
+              <span class="slider-head"><span class="mono">Y</span><output class="mono" id="oy-val">0</output></span>
+              <input id="offset-y" type="range" min="-200" max="200" step="1" value="0" />
+            </label>
+          </section>
+
+          <!-- Sync status -->
+          <section class="group">
+            <div class="group-head"><h3 data-i18n="statusTitle">ステータス</h3></div>
+            <div class="status" id="status" aria-live="polite">
+              <span class="st" data-i18n-title="stConn"><span class="mono k">LINK</span><b class="mono" id="st-conn">—</b></span>
+              <span class="st" data-i18n-title="stOffset"><span class="mono k">OFFSET</span><b class="mono" id="st-offset">—</b></span>
+              <span class="st" data-i18n-title="stDrift"><span class="mono k">DRIFT</span><b class="mono" id="st-drift">—</b></span>
+              <span class="st" data-i18n-title="stMedia"><span class="mono k">MEDIA</span><b class="mono" id="st-media">—</b></span>
+              <span class="st canvas-only" title="FPS"><span class="mono k">FPS</span><b class="mono" id="st-fps">—</b></span>
+            </div>
+          </section>
+        </div>
+      </aside>
+
+      <!-- Fixed footer (home only): ad slot + links -->
+      <footer class="site-footer" id="site-footer">
+        <div class="ad-slot" id="ad-slot"></div>
+        <nav class="footer-links">
+          <a data-site-link="privacy" href="https://harunaka726-coder.github.io/tiledscreen-sync-privacy/" target="_blank" rel="noopener" data-i18n="privacy">Privacy Policy</a>
+          <a data-site-link="contact" href="https://harunakajima.com/contact/" target="_blank" rel="noopener" data-i18n="contact">Contact</a>
+          <a data-site-link="works" href="https://harunakajima.com/" target="_blank" rel="noopener" data-i18n="works">Other works</a>
+          <span class="copyright">© 2026 Haru Nakajima</span>
+        </nav>
+      </footer>
+
+      <!-- First visit: how to play -->
+      <div class="modal-scrim" id="onboard" hidden>
+        <div class="modal" role="dialog" aria-modal="true" aria-labelledby="onboard-title">
+          <span class="logo logo-md" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+          <h2 id="onboard-title" data-i18n="onboardTitle"></h2>
+          <ol class="steps">
+            <li><span class="step-icon"><i data-icon="add"></i></span><span data-i18n="onboard1"></span></li>
+            <li><span class="step-icon"><i data-icon="share"></i></span><span data-i18n="onboard2"></span></li>
+            <li><span class="step-icon"><i data-icon="play_arrow"></i></span><span data-i18n="onboard3"></span></li>
+          </ol>
+          <div class="modal-actions">
+            <a class="btn-text" href="/howto" data-i18n="onboardMore"></a>
+            <button type="button" class="btn-filled" id="onboard-ok" data-i18n="gotIt"></button>
+          </div>
+        </div>
+      </div>
+
+      <!-- In a room: the how-to page as an overlay, so the room stays connected -->
+      <div class="howto-sheet" id="howto-sheet" role="dialog" aria-modal="true" aria-labelledby="howto-sheet-title" hidden>
+        <div class="howto-sheet-head">
+          <h2 id="howto-sheet-title"><span class="logo" aria-hidden="true"><i></i><i></i><i></i><i></i></span>TiledScreen Sync</h2>
+          <button type="button" class="icon-btn" id="howto-close" data-i18n-label="close"><i data-icon="close"></i></button>
+        </div>
+        <iframe id="howto-frame" title="How to use"></iframe>
+      </div>
+    </div>
+
+    <script type="module" src="/js/app.js"></script>
+  </body>
+</html>

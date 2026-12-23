@@ -1,0 +1,24 @@
+{
+  "name": "tiledscreen-sync",
+  "version": "0.1.0",
+  "description": "Play one video across several phones as a single tiled screen, in sync.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node --watch server/index.js",
+    "worker:dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "prerender": "node scripts/prerender.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "ws": "^8.18.0"
+  },
+  "devDependencies": {
+    "wrangler": "^4.177.0"
+  }
+}

@@ -1,0 +1,12 @@
+node_modules/
+.DS_Store
+*.log
+.env
+.dev.vars
+.vscode/
+.idea/
+.wrangler/
+
+# 手元のサンプル動画とアップロード一時保存（本番は R2）
+sample/
+store/

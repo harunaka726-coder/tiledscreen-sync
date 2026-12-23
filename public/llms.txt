@@ -1,0 +1,27 @@
+# TiledScreen Sync
+
+> Free browser app that splits one video across 2–4 smartphones and plays it in sync as a single big screen. No install, no sign-up: create a room, share the invite code, tap play.
+
+TiledScreen Sync is a free web app by Haru Nakajima (https://harunakajima.com/). A host (PC or phone) creates a room, other phones join with a six-character invite code, each phone is assigned a tile of a layout (2×2 quad, stacked or side by side), and one video plays across all screens in sync. Devices only need an internet connection and a modern browser; no install or account. Available in English, Japanese, Spanish and Chinese.
+
+## Pages
+
+- [App](https://tiledscreensync.harunakajima.com/): create or join a room and play
+- [How to use and FAQ](https://tiledscreensync.harunakajima.com/howto): step-by-step guide and frequently asked questions
+- [Full text for LLMs](https://tiledscreensync.harunakajima.com/llms-full.txt): the complete guide and FAQ in all four languages
+- [Privacy policy](https://harunaka726-coder.github.io/tiledscreen-sync-privacy/)
+
+## Key facts
+
+- **What is TiledScreen Sync?** A free web app that turns several smartphones into one large screen. Each phone shows its own part of the same video, and playback starts and stays in sync across all of them.
+- **Do I need to install an app or create an account?** No. It runs in the browser (Chrome, Safari, Edge, Firefox) on phones, tablets and PCs. You can also add it to your home screen as a web app.
+- **How many phones can I use?** Layouts are made for 2 to 4 phones: a 2×2 quad (landscape or portrait), two stacked, or two side by side. The host can be a PC or one of the phones.
+- **Do all devices have to be on the same Wi-Fi?** No. Devices only need an internet connection. They join the same room with the invite code and each one streams the video.
+- **Which videos can I play?** Built-in samples (goldfish, fireworks, train window) or your own video file (MP4, WebM or MOV, up to 95 MB). Uploaded videos are kept only temporarily and are deleted automatically after the room closes.
+- **How accurate is the sync?** Every device measures its clock offset to the server every couple of seconds, starts at a scheduled moment and keeps correcting drift while playing. The settings panel shows the current drift in milliseconds; it is usually a few tens of milliseconds or less.
+- **Is it free?** Yes. TiledScreen Sync is free to use, with no sign-up or in-app purchases.
+
+## Optional
+
+- [Other works by the author](https://harunakajima.com/)
+- [Contact](https://harunakajima.com/contact/)

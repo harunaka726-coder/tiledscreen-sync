@@ -1,0 +1,20 @@
+{
+  "baseUrl": "https://tiledscreensync.harunakajima.com/media/samples",
+  "samples": [
+    {
+      "id": "fish",
+      "file": "goldfish_light.mp4",
+      "label": { "ja": "金魚", "en": "Goldfish", "es": "Peces dorados", "zh": "金鱼" }
+    },
+    {
+      "id": "fireworks",
+      "file": "fireworks_light.mp4",
+      "label": { "ja": "花火", "en": "Fireworks", "es": "Fuegos artificiales", "zh": "烟花" }
+    },
+    {
+      "id": "train",
+      "file": "train_light.mp4",
+      "label": { "ja": "車窓", "en": "Train window", "es": "Vista del tren", "zh": "车窗" }
+    }
+  ]
+}
