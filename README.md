@@ -397,7 +397,7 @@ PowerShell の例: `$env:MAX_UPLOAD_MB='1024'; npm start`
   - `sitemap.xml`（hreflang 付き）、`llms.txt`、`llms-full.txt`（全 4 言語の全文）
 - 言語を切り替えると title・description・OGP・canonical も JS で切り替わります（`site.js` の `applySeo`）。
 - `robots.txt` は検索エンジンと AI クローラー（GPTBot・ClaudeBot・PerplexityBot・Google-Extended など）を明示的に許可。API と動画アップロードは `X-Robots-Tag: noindex`。
-- OG 画像 `public/og-image.png`（1200×630）を作り直すときは、`scripts/og/` の 2 ファイルを一時的に `public/` へコピーし、`npx wrangler dev` 中に `msedge --headless=new --window-size=1200,630 --screenshot=public/og-image.png http://127.0.0.1:8787/og-template` を実行。
+- OG 画像 `public/og-image.png`（1200×630）は金魚の動画の 1 コマを 2×2 のスマホに分割した絵です。作り直すときは `node scripts/og/serve-sample.mjs`（http://127.0.0.1:3098 で `scripts/og/` と `public/` を配信）を起動し、`msedge --headless=new --window-size=1200,630 --screenshot=public/og-image.png http://127.0.0.1:3098/og-template` を実行します。Google Play 用フィーチャーグラフィック（1024×500）は `feature-template` を同様に撮影します。
 - 公開後: Google Search Console と Bing Webmaster Tools にドメインを登録し、`https://tiledscreensync.harunakajima.com/sitemap.xml` を送信。
 
 ## USB で実機確認（同じ Wi-Fi が使えないとき）
